@@ -1,0 +1,16 @@
+Disaster Prediction Model Summary
+================================
+
+Model Architecture: ResNet50 + Custom Head
+Input Size: 224x224
+Number of Classes: 6
+Classes: cyclone, earthquake, fire, flood, hurricane, tornado
+
+Training Results:
+Test Accuracy: 0.8036 (80.36%)
+Test Loss: 0.9271
+
+Dataset Information:
+Training samples: 794
+Validation samples: 225
+Test samples: 119
